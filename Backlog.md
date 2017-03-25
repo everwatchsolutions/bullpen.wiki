@@ -1,4 +1,8 @@
 ## High-Level Backlog ##
+
+The below information is outdated please refer to the issues of this repo.
+
+
 1. Security - enable TLS for Bullpen, so every connection is HTTPS. **(#34 - Enable TLS)**
 1. Login/Authentication - 
    * Eliminate the need for dual sign-in.  Right now, the site prompts the user to sign-in via a modal before using a full-page browser login screen.  The modal needs to be eliminated, and users should only have to login via the full-page login screen.
