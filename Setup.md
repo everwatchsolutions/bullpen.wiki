@@ -1,5 +1,5 @@
 # Setup
-Below are instructions on how to setup Polairs ATS. You may have to alter commands slightly based on your OS. 
+Below are instructions on how to setup Bullpen. You may have to alter commands slightly based on your OS. 
 ### Prerequisites
 * MongoDB
 * Maven
