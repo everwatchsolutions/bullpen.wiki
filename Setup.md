@@ -1,5 +1,16 @@
-1. Install Node.js and npm. Head over to the Node.js website if you need to do that. Next, install Gulp, you might need to run them as sudo. ``npm install -g gulp``
-2. ``git clone https://github.com/acesinc/bullpen-center.git``
-3. ``cd bullpen-center``
-4. ``npm install``
-5. ``API_URL="https://45.55.238.107:4444" npm start`` This will start it with the digital ocean backend
+# Setup
+Below are instructions on how to setup Polairs ATS. You may have to alter commands slightly based on your OS. 
+### Prerequisites
+* MongoDB
+* Maven
+* Tomcat 8.35
+  * In your bin folder create a file called setenv.sh and add the following
+  * ``#! /bin/sh``
+  * ``JAVA_OPTS="$JAVA_OPTS -Dspring.profiles.active=dev"``
+
+## Steps
+1. ``git clone https://github.com/acesinc/bullpen.git``
+2.  ``cd bullpen``
+3.  ``mvn clean install``
+4.  ``cd bullpen-web``
+5.  ``sh fullCleanBuildAndRunTomcat.sh`` NOTE: this assumes you are on OSX and ats and tomcat folders are on your desktop changes may be needed. 
