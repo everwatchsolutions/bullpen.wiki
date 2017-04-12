@@ -11,8 +11,8 @@ The below information is outdated please refer to the issues of this repo.
 1. Metrics - create a service to gather metrics on user activity.
 1. Enable for Other Customers - configure the service to offer customized home pages of app listings to other companies & organizations on a case-by-case basis (i.e. for any companies that we're working w/on proposals).
 1. Notifications - receive company-wide notifications in the UI.  Viewable & accessible by all users, and only admins can push them out.
-  * Need a modal to type up and push notifications, and view a history of all notifications sent.
-  * Remove 'AppsMall' from Notifications box.
+   * Need a modal to type up and push notifications, and view a history of all notifications sent.
+   * Remove 'AppsMall' from Notifications box.
 1. App Submission - need to clean this up by removing certain AppsMall-specific questions, tailor the POCs to commercial enterprises, etc.
 1. User/Role Management - create (or reuse from OZP) an interface to allow admins to create accounts for users & grant them access.
 1. New UI/UX code - utilize newer, more sustainable JS & CSS libraries to improve the look & feel of Bullpen.
