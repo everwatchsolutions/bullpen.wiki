@@ -3,12 +3,12 @@
 The below information is outdated please refer to the issues of this repo.
 
 
-1. Security - enable TLS for Bullpen, so every connection is HTTPS. **(#34 - Enable TLS)**
+1. Security - enable TLS for Bullpen, so every connection is HTTPS.
 1. Login/Authentication - 
    * Eliminate the need for dual sign-in.  Right now, the site prompts the user to sign-in via a modal before using a full-page browser login screen.  The modal needs to be eliminated, and users should only have to login via the full-page login screen.
    * Create two distinct logins: one for general users, one for admins.  Admins would have the current access they have in Bullpen now - ability to add/subtract apps, make changes to wording, upload new icons, etc.  General users (basically everyone except for the Bullpen team) would be able to use the tool, but not make changes to it. **(#39 - Create Two Distinct Logins)**
 1. Guidebooks - re-incorporate the side panel w/links to pages of editable text.  Viewable & accessible by all users, and only admins can add pages, remove them, or make modifications.
-1. Metrics - create a service to gather metrics on user activity. **(#21 - Metrics)**
+1. Metrics - create a service to gather metrics on user activity.
 1. Enable for Other Customers - configure the service to offer customized home pages of app listings to other companies & organizations on a case-by-case basis (i.e. for any companies that we're working w/on proposals).
 1. Notifications - receive company-wide notifications in the UI.  Viewable & accessible by all users, and only admins can push them out.
   * Need a modal to type up and push notifications, and view a history of all notifications sent.
